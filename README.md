@@ -10,4 +10,4 @@ The program writes one line — the phone's own last words at 1% battery — to 
 
 > 1%. You closed the calculator to save me. I wish I believed in something that much.
 
-It treats a futile battery-saving gesture (closing the calculator app) as an enviable act of faith, and delivers its final insult with deathbed sincerity.
+It turns a futile battery-saving gesture (closing the calculator app) into an enviable act of faith, and delivers its final insult with deathbed sincerity.
