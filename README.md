@@ -6,8 +6,8 @@
 
 Entry for the [make.fun bounty "Last Words at 1 Percent"](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504).
 
-The program writes one line — the phone's own last words at 1% battery — to `/output/entry.txt`:
+The program writes one line to `/output/entry.txt`:
 
 > 1%. You closed the calculator to save me. I wish I believed in something that much.
 
-It turns a futile battery-saving gesture (closing the calculator app) into an enviable act of faith, and delivers its final insult with deathbed sincerity.
+It reads the gesture — shutting the calculator to spare a dying battery — as an act of faith, and wishes it could believe in anything that deeply.
